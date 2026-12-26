@@ -1,4 +1,3 @@
-
 # 1. Elicitatietechnieken
 ## 1.1 Requirement Elicitatietechnieken
 
@@ -217,11 +216,11 @@ Biedt hulp voor:
 - Release plannen (MVP, MLP, volgende versie...)
 
 Backbone van een user story map geeft het grote geheel weer:
-![](../Pasted%20image%2020261112110229.png)
+![](img/Pasted%20image%2020261112110229.png)
 
 
 #### 1.4.1.1 De twee assen van de USM
-![](../Pasted%20image%2020261112110328.png)
+![](img/Pasted%20image%2020261112110328.png)
 
 ### 1.4.2 De backbone: de horizontale lijn
 De backbone is de bovenste rij van de User Story Map
@@ -539,7 +538,7 @@ Kanban is een visuele _pull_-flow zonder vaste rollen of sprints, met **WIP-limi
 |Limieten|Op sprintniveau|WIP-limieten op _in progress_|WIP-limieten op _in progress_|
 |Beste fit|Feature-gedreven sprints|Support, operations, onderhoud|Hybride teams|
 
-![](../Pasted%20image%2020261226152920.png)
+![](img/Pasted%20image%2020261226152920.png)
 
 ## 4.6 Kernbegrippen
 
